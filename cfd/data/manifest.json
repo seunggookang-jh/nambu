@@ -1,0 +1,165 @@
+{
+ "version": 1,
+ "combos": [
+  {
+   "key": "Case1_NG_East",
+   "case": "Case1_NG",
+   "wind": "East",
+   "json": "Case1_NG_East.json",
+   "video": "Case1_NG_East.mp4",
+   "videoBytes": 18686700,
+   "width": 3056,
+   "height": 2080
+  },
+  {
+   "key": "Case1_NG_North",
+   "case": "Case1_NG",
+   "wind": "North",
+   "json": "Case1_NG_North.json",
+   "video": "Case1_NG_North.mp4",
+   "videoBytes": 11008007,
+   "width": 2768,
+   "height": 2192
+  },
+  {
+   "key": "Case1_NG_South",
+   "case": "Case1_NG",
+   "wind": "South",
+   "json": "Case1_NG_South.json",
+   "video": "Case1_NG_South.mp4",
+   "videoBytes": 12892598,
+   "width": 3840,
+   "height": 2176
+  },
+  {
+   "key": "Case1_NG_West",
+   "case": "Case1_NG",
+   "wind": "West",
+   "json": "Case1_NG_West.json",
+   "video": "Case1_NG_West.mp4",
+   "videoBytes": 13418976,
+   "width": 3456,
+   "height": 2096
+  },
+  {
+   "key": "Case2_H2_East",
+   "case": "Case2_H2",
+   "wind": "East",
+   "json": "Case2_H2_East.json",
+   "video": "Case2_H2_East.mp4",
+   "videoBytes": 14849815,
+   "width": 3808,
+   "height": 2160
+  },
+  {
+   "key": "Case2_H2_North",
+   "case": "Case2_H2",
+   "wind": "North",
+   "json": "Case2_H2_North.json",
+   "video": "Case2_H2_North.mp4",
+   "videoBytes": 14658342,
+   "width": 3856,
+   "height": 1856
+  },
+  {
+   "key": "Case2_H2_South",
+   "case": "Case2_H2",
+   "wind": "South",
+   "json": "Case2_H2_South.json",
+   "video": "Case2_H2_South.mp4",
+   "videoBytes": 17411642,
+   "width": 2976,
+   "height": 2256
+  },
+  {
+   "key": "Case2_H2_West",
+   "case": "Case2_H2",
+   "wind": "West",
+   "json": "Case2_H2_West.json",
+   "video": "Case2_H2_West.mp4",
+   "videoBytes": 13894847,
+   "width": 3424,
+   "height": 2192
+  },
+  {
+   "key": "Case3_Ethanol_East",
+   "case": "Case3_Ethanol",
+   "wind": "East",
+   "json": "Case3_Ethanol_East.json",
+   "video": "Case3_Ethanol_East.mp4",
+   "videoBytes": 1681500,
+   "width": 1792,
+   "height": 1456
+  },
+  {
+   "key": "Case3_Ethanol_North",
+   "case": "Case3_Ethanol",
+   "wind": "North",
+   "json": "Case3_Ethanol_North.json",
+   "video": "Case3_Ethanol_North.mp4",
+   "videoBytes": 1530969,
+   "width": 1984,
+   "height": 1232
+  },
+  {
+   "key": "Case3_Ethanol_South",
+   "case": "Case3_Ethanol",
+   "wind": "South",
+   "json": "Case3_Ethanol_South.json",
+   "video": "Case3_Ethanol_South.mp4",
+   "videoBytes": 1639437,
+   "width": 1232,
+   "height": 2144
+  },
+  {
+   "key": "Case3_Ethanol_West",
+   "case": "Case3_Ethanol",
+   "wind": "West",
+   "json": "Case3_Ethanol_West.json",
+   "video": "Case3_Ethanol_West.mp4",
+   "videoBytes": 2020237,
+   "width": 2176,
+   "height": 1584
+  },
+  {
+   "key": "Case4_NG_East",
+   "case": "Case4_NG",
+   "wind": "East",
+   "json": "Case4_NG_East.json",
+   "video": "Case4_NG_East.mp4",
+   "videoBytes": 6259477,
+   "width": 3712,
+   "height": 1984
+  },
+  {
+   "key": "Case4_NG_North",
+   "case": "Case4_NG",
+   "wind": "North",
+   "json": "Case4_NG_North.json",
+   "video": "Case4_NG_North.mp4",
+   "videoBytes": 5478656,
+   "width": 3632,
+   "height": 2144
+  },
+  {
+   "key": "Case4_NG_South",
+   "case": "Case4_NG",
+   "wind": "South",
+   "json": "Case4_NG_South.json",
+   "video": "Case4_NG_South.mp4",
+   "videoBytes": 4493192,
+   "width": 3904,
+   "height": 1408
+  },
+  {
+   "key": "Case4_NG_West",
+   "case": "Case4_NG",
+   "wind": "West",
+   "json": "Case4_NG_West.json",
+   "video": "Case4_NG_West.mp4",
+   "videoBytes": 5578171,
+   "width": 2928,
+   "height": 2304
+  }
+ ]
+}
